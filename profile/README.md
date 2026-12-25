@@ -1,52 +1,72 @@
-<div align="center">
-  <a href="https://matily.org">
-    <img src="../assets/matily-hero.svg" alt="Matily — open-source software for an AI-native world" width="100%">
-  </a>
-</div>
+<p align="center">
+  <a href="https://matily.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/hero-light.svg" alt="Matily Labs builds free, open-source software" width="100%"></picture></a>
+</p>
 
-<div align="center">
-  <br>
-  <a href="https://matily.org"><img alt="Explore Matily software" src="https://img.shields.io/badge/Explore_matily.org-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://github.com/MatilyLabs"><img alt="Follow Matily Labs on GitHub" src="https://img.shields.io/badge/Follow_MatilyLabs-111827?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="mailto:support@matily.org"><img alt="Contact Matily" src="https://img.shields.io/badge/Contact_the_studio-0D9488?style=for-the-badge&logo=maildotru&logoColor=white"></a>
-</div>
+<p align="center">
+  <a href="https://matily.org"><img alt="matily.org" src="https://img.shields.io/badge/matily.org-14604a?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.youtube.com/@matilylabs"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-15181b?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="mailto:support@matily.org"><img alt="Contact" src="https://img.shields.io/badge/Contact-15181b?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/riponcm?tab=repositories"><img alt="GitHub stars" src="https://img.shields.io/github/stars/riponcm?affiliations=OWNER&style=flat-square&label=GitHub%20stars&color=14604a"></a>
+  <a href="https://pypistats.org/packages/projectmem"><img alt="projectmem downloads per month" src="https://img.shields.io/pypi/dm/projectmem?style=flat-square&label=projectmem%20downloads&color=14604a"></a>
+  <a href="https://matily.org/#software"><img alt="14 tools" src="https://img.shields.io/badge/tools-14-14604a?style=flat-square"></a>
+  <a href="https://matily.org/#about"><img alt="Free" src="https://img.shields.io/badge/price-free-14604a?style=flat-square"></a>
+</p>
 
 ## Software should work for you—not watch you
 
 **Matily Labs** is a non-profit software studio building free, open-source, privacy-first tools for creators, developers, researchers, and everyday users. Our software favors local processing, transparent code, and useful free features over tracking, lock-in, and subscriptions.
 
-- **Open source:** inspect it, improve it, or build on it.
-- **Privacy first:** local-first whenever the product allows it.
-- **Free to use:** useful software without an essential-feature paywall.
-- **Built to last:** lightweight tools with practical, focused designs.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/promise-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/promise-light.svg" alt="No ads, no paywall, no tracking, no black boxes" width="100%"></picture>
+</p>
 
-## AI and creative tools
+## Most popular
 
-| Product | What it does |
-| --- | --- |
-| **[OpenVedit](https://matily.org)** · *In development* | Professional open-source **AI video editor** for multi-track editing, captions, voice, and assistive AI workflows. Built as a local-first desktop application. |
-| **[NextGenUp](https://matily.org/nextgenup/)** · [Source](https://github.com/riponcm/nextgenUp) | Free **AI image and video upscaler**. Enhance photos to 8K and video to 4K locally with Real-ESRGAN and GFPGAN—a cross-platform Topaz alternative. |
-| **[GemType](https://gemtype.matily.org)** · [Source](https://github.com/riponcm/GemType) | Open-source **Grammarly alternative** for Chrome, Safari, desktop, and Microsoft Word. Grammar checking and AI rewriting with your own Gemini API key. |
-| **[Bokro](https://pypi.org/project/bokro/)** · PyPI | CPU-friendly **image-to-video generator** with camera motion, living effects, local voiceover, and automatically timed subtitles. |
-| **[BrandSearchIQ](https://brandsearchiq.com)** | AI naming workbench that generates brand ideas and helps founders check domain availability in one place. |
+<p align="center">
+  <a href="https://projectmem.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/feat-projectmem-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/feat-projectmem-light.svg" alt="projectmem: A local-first memory layer that makes AI coding agents experienced — not amnesiac." width="32.5%"></picture></a>
+  <a href="https://matily.org/nextgenup/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/feat-nextgenup-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/feat-nextgenup-light.svg" alt="NextGenUp: Free AI tools for video, photos &amp; audio — on Android, Mac, Windows &amp; Linux." width="32.5%"></picture></a>
+  <a href="https://gemtype.matily.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/feat-gemtype-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/feat-gemtype-light.svg" alt="GemType: The free, open-source Grammarly alternative — browser, desktop, Word, Android &amp; iPhone." width="32.5%"></picture></a>
+</p>
 
-## Developer and desktop tools
+<p align="center">
+  <a href="https://github.com/riponcm/projectmem"><img alt="projectmem GitHub stars" src="https://img.shields.io/github/stars/riponcm/projectmem?style=flat-square&label=projectmem&color=14604a"></a>
+  <a href="https://github.com/riponcm/nextgenUp"><img alt="NextGenUp GitHub stars" src="https://img.shields.io/github/stars/riponcm/nextgenUp?style=flat-square&label=NextGenUp&color=14604a"></a>
+  <a href="https://github.com/riponcm/GemType"><img alt="GemType GitHub stars" src="https://img.shields.io/github/stars/riponcm/GemType?style=flat-square&label=GemType&color=14604a"></a>
+</p>
 
-| Product | What it does |
-| --- | --- |
-| **[projectmem](https://projectmem.dev)** · [Source](https://github.com/riponcm/projectmem) · [PyPI](https://pypi.org/project/projectmem/) | Local-first **memory for AI coding agents**. An MCP server that records issues, attempts, fixes, and decisions so Claude Code, Cursor, Codex, and other agents avoid repeating failed work. |
-| **[Jharu](https://jharu.matily.org)** · [Source](https://github.com/riponcm/Jharu) | Open-source **disk cleaner for developers**. Safely clean Hugging Face, Ollama, Docker, npm, pip, Conda, Xcode, and other caches on macOS and Windows. |
-| **[Media Grabber](https://github.com/riponcm/media-grabber)** | Privacy-friendly Chrome extension for detecting and downloading page media, handling HLS/DASH streams, and recording tab or microphone audio. |
-| **[webmbridge](https://github.com/riponcm/webmbridge)** | One-click **WebM importer for Adobe Premiere Pro**. Converts VP8/VP9 media to MP4 or ProRes with FFmpeg and imports it into the active project. |
+## All 14 tools
 
-## Research and academic tools
+### Apps
 
-| Product | What it does |
-| --- | --- |
-| **[AcadGIS](https://acadgis.com)** · [Docs](https://doc.acadgis.com) · [Source](https://github.com/riponcm/AcadGIS) | Create publication-ready study-area, choropleth, terrain, river, and locator maps without ArcGIS, QGIS, or manually downloaded shapefiles. |
-| **[GeoEQ](https://geoeq.org)** · [Source](https://github.com/geoeq/geoeq) · [PyPI](https://pypi.org/project/geoeq/) | Research-grade **Python library for geotechnical engineering**, covering laboratory characterization, site investigation, engineering design, soil dynamics, and data exchange. |
-| **[LitRank](https://matily.org/litrank/)** · [Source](https://github.com/riponcm/LitRank) | Adds SJR quartiles, impact scores, open-access indicators, research projects, and BibTeX export to Google Scholar. |
-| **[AcadPro](https://acadpro.netlify.app)** · [Source](https://github.com/riponcm/acadpro) | Fast, JSON-driven academic portfolio and lab website template for students, researchers, professors, and university groups. |
+<p>
+  <a href="https://matily.org/nextgenup/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-nextgenup-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-nextgenup-light.svg" alt="NextGenUp: Free AI tools for video, photos &amp; audio — on Android, Mac, Windows &amp; Linux." width="49%"></picture></a>
+  <a href="https://gemtype.matily.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-gemtype-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-gemtype-light.svg" alt="GemType: The free, open-source Grammarly alternative — browser, desktop, Word, Android &amp; iPhone." width="49%"></picture></a>
+  <a href="https://matily.org/MarkDownly/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-markdownly-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-markdownly-light.svg" alt="MarkDownly: The free Markdown editor and viewer — double-click the preview to jump to the source." width="49%"></picture></a>
+  <a href="https://matily.org/TexOwl/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-texowl-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-texowl-light.svg" alt="TexOwl: The free, offline LaTeX editor and Overleaf alternative — compiles on your own computer." width="49%"></picture></a>
+  <a href="https://jharu.matily.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-jharu-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-jharu-light.svg" alt="Jharu: A free, open-source disk cleaner for developers — macOS &amp; Windows." width="49%"></picture></a>
+  <a href="https://matily.org/maxrar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-maxrar-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-maxrar-light.svg" alt="MaxRAR: Know what you unpack — a free archive manager that opens RAR." width="49%"></picture></a>
+  <a href="https://matily.org/meghxl/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-meghxl-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-meghxl-light.svg" alt="MeghXL: Your team&#x27;s private transfer cloud — send any file across your LAN." width="49%"></picture></a>
+</p>
+
+### Add-ons
+
+<p>
+  <a href="https://matily.org/litrank/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-litrank-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-litrank-light.svg" alt="LitRank: Literature review for Google Scholar — journal ranks, a search log and author analysis." width="49%"></picture></a>
+  <a href="https://chromewebstore.google.com/detail/ddabljeecabankgggocbidpkhgiggjeo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-media-grabber-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-media-grabber-light.svg" alt="Media Grabber: Free, open-source video downloader for Chrome — one MP4, any stream, any audio as MP3." width="49%"></picture></a>
+  <a href="https://matily.org/CharAI/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-charai-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-charai-light.svg" alt="CharAI: Draw any person as data, direct them with a script — 2D character animation for AI agents." width="49%"></picture></a>
+  <a href="https://github.com/riponcm/webmbridge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-webmbridge-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-webmbridge-light.svg" alt="webmbridge: One-click WebM importer for Adobe Premiere Pro." width="49%"></picture></a>
+</p>
+
+### Python packages
+
+<p>
+  <a href="https://projectmem.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-projectmem-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-projectmem-light.svg" alt="projectmem: A local-first memory layer that makes AI coding agents experienced — not amnesiac." width="49%"></picture></a>
+  <a href="https://geoeq.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-geoeq-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-geoeq-light.svg" alt="GeoEQ: A comprehensive Python library for geotechnical engineering." width="49%"></picture></a>
+  <a href="https://acadgis.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-acadgis-dark.svg"><img src="https://raw.githubusercontent.com/MatilyLabs/.github/main/profile/assets/card-acadgis-light.svg" alt="AcadGIS: Publication-ready study-area maps for research — in a few lines of Python." width="49%"></picture></a>
+</p>
 
 ## Start exploring
 
@@ -54,6 +74,6 @@ Visit **[matily.org](https://matily.org)** for screenshots, downloads, documenta
 
 Have an idea, found a bug, or want to contribute? Open an issue in the relevant project repository or email **[support@matily.org](mailto:support@matily.org)**.
 
-<div align="center">
-  <sub>Made with care in Salt Lake City · No trackers · No lock-in · Open to everyone</sub>
-</div>
+<p align="center">
+  <sub>© 2026 Matily · Salt Lake City, UT · Free · open source · no ads</sub>
+</p>
